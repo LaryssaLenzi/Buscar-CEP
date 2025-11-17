@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta CEP</title>
+    <link rel="icon" href="img/map.png" type="icon/png" >
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <div class="quadrodeconsulta">
+
+        <section class="busca">
+            <h2>Consultar Endereço via CEP</h2>
+
+            <label for="cep">CEP:</label>
+            <input type="text" id="cep" placeholder="Digite o CEP" maxlength="9" />
+
+            <button id="btnConsultar">Consultar</button>
+
+        </section>
+
+        <p id="loading">Carregando...</p>
+        <p id="erro"></p>
+
+        <section class="resultado">
+            <label>Rua:</label>
+            <input type="text" id="rua" readonly />
+
+            <label>Bairro:</label>
+            <input type="text" id="bairro" readonly />
+
+            <label>Cidade:</label>
+            <input type="text" id="cidade" readonly />
+
+            <label>Estado:</label>
+            <input type="text" id="estado" readonly />
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

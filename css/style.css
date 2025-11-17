@@ -1,0 +1,133 @@
+/* GERAL */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 30px 10px; 
+    background: linear-gradient(135deg, #e4eeff 0%, #a5c4f7 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* QUADRO DE CONSULTA */
+.quadrodeconsulta {
+    border: 1px solid #ddd; 
+    max-width: 500px; 
+    width: 90%;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1), 0 5px 15px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+}
+
+/* TÍTULO */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333; 
+    border-bottom: 2px solid #007bff; 
+    padding-bottom: 10px;
+    font-size: 1.8em;
+}
+
+/* LABELS */
+label {
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    display: block;
+    color: #555;
+}
+
+/* CAMPOS DE INPUT */
+input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px; 
+    box-sizing: border-box; 
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* INPUT - FOCUS */
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    outline: none; 
+}
+
+/* CAMPOS READONLY (RESULTADO) */
+.resultado input[readonly] {
+    background-color: #f9f9f9;
+    color: #333;
+    cursor: default;
+}
+
+/* BOTÃO DE CONSULTA */
+button {
+    width: 100%; 
+    margin-top: 25px;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    border-radius: 8px; 
+    color: white;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.3);
+}
+
+/* BOTÃO - DESABILITADO */
+button:disabled {
+    background: #a9c5e3;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* MENSAGEM DE CARREGANDO */
+#loading {
+   
+    display: none; 
+    margin-top: 15px;
+    font-style: italic;
+    color: #007bff; 
+    text-align: center;
+    font-weight: 600;
+}
+
+/* MENSAGEM DE ERRO */
+#erro {
+ 
+    display: none; 
+    color: #dc3545; 
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #dc3545;
+    background-color: #f8d7da;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* RESPONSIVIDADE  */
+@media (max-width: 550px) {
+    .quadrodeconsulta {
+        padding: 25px 20px; 
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+}
+
+@media (max-width: 400px) {
+    .quadrodeconsulta {
+        width: 95%; 
+        padding: 15px; 
+    }
+}
